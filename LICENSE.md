@@ -3,7 +3,7 @@
 ## Assets License (All Rights Reserved)
 
 All Rights Reserved
-Copyright (c) 2026 Creators of Superposition / Volcano Bay Studios 
+Copyright (c) 2026 Superposition / Volcano Bay Studios 
 
 This license applies to any files under the following directories:
 - ./common/src/main/resources/assets/
